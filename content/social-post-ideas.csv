@@ -1,0 +1,52 @@
+channel,topic,hook,target_page,format,priority,notes
+Facebook,Bonus-Tarife im zweiten Jahr,"Ein Bonus reduziert die Kosten — aber nur einmal. Im zweiten Jahr zahlst du den vollen Preis. So erkennst du die Falle.",/bonus-stromtarif/,Text + OG-Vorschau,hoch,Klassiker — viele wissen das nicht
+Threads,Preisgarantie schützt nicht alles,"Mythos: Preisgarantie = stabiler Endpreis.
+Realität: Bei eingeschränkter Garantie sind oft Steuern und Umlagen ausgenommen. Lies das Tarifdatenblatt.",/preisgarantie-strom/,Thread 2 Posts,hoch,Aufklärungsbedarf gross
+Facebook,Grundversorgung vs Sondervertrag,"Du bist in der Grundversorgung? Dann zahlst du meist deutlich mehr als nötig. Was der Unterschied zum Sondervertrag ist — und warum Wechsel oft sinnvoll ist.",/grundversorgung-wechseln/,Text + OG-Vorschau,hoch,Conversion-naher Anlass
+Threads,MaLo-ID in einfach,"MaLo-ID = 11 Ziffern. Steht auf deiner Stromrechnung. Brauchst du beim Wechsel — aber meist reicht auch die Zählernummer plus Adresse.",/stromtarif-verstehen/,Thread 1 Post,mittel,Erklärbär-Content
+Reels,Arbeitspreis vs Grundpreis,"Visuell: Tafel mit zwei Säulen — eine fest (Grundpreis), eine variabel (Arbeitspreis pro kWh).",/arbeitspreis-grundpreis/,Reel 30s,mittel,Aufwand hoch — nur wenn Ressourcen da
+Reels,24-Stunden-Lieferantenwechsel,"Du wechselst deinen Stromanbieter und der Strom ist 24 Stunden weg? Falsch. So funktioniert es wirklich.",/stromanbieter-wechseln/,Reel 45s,mittel,Häufiger Mythos
+Facebook,Strom bei Umzug - 3 Fehler,"Beim Umzug verpassen viele 3 Dinge: 1) Zählerstand notieren, 2) alten Vertrag rechtzeitig kündigen, 3) neuen Tarif vor Einzug abschliessen. So vermeidest du die Grundversorgung.",/stromanbieter-bei-umzug/,Text + OG-Vorschau,hoch,Saisonal stark
+Threads,Ökostrom-Label kurz erklärt,"Mythos: Jeder Ökostromtarif fördert die Energiewende.
+Realität: Nur Tarife mit ok-power oder Grüner Strom Label garantieren Zusätzlichkeit — also echte neue Anlagen.",/oekostrom-vergleich/,Thread 2 Posts,hoch,Differenzierungsthema
+Facebook,Strompreiserhöhung was tun,"Brief von deinem Stromanbieter mit Preiserhöhung im Postfach? Du hast 14 Tage Sonderkündigungsrecht. So gehst du vor.",/blog/strompreiserhoehung-was-tun/,Text + OG-Vorschau,hoch,Reagiert auf konkrete Lebenssituation
+Threads,Kündigungsfrist Stromvertrag,"Sondervertrag: meist 1 Monat zur Mindestlaufzeit.
+Grundversorgung: 2 Wochen jederzeit.
+Bei Preiserhöhung: 14 Tage Sonderkündigung.
+Notiere die Fristen im Kalender.",/blog/kuendigungsfrist-stromvertrag/,Thread 1 Post,mittel,Praxiswissen
+Facebook,Stromverbrauch 2 Personen,"Wie viel Strom braucht ein 2-Personen-Haushalt im Jahr? Üblich sind 2.000 bis 3.000 kWh. Mit elektrischer Warmwasserbereitung mehr. Hier die Richtwerte und Spartipps.",/blog/stromverbrauch-2-personen/,Text + OG-Vorschau,mittel,Long-Tail-Traffic
+Threads,Effektivpreis statt Bonus,"Wenn du Tarife vergleichst sortiere nach Effektivpreis im 2. Jahr — nicht nach Bonus. So vermeidest du Tarife die im Folgejahr teurer werden.",/bonus-stromtarif/,Thread 1 Post,hoch,Praktischer Tipp
+Facebook,Stromverbrauch Familie,"Familie mit 4 Personen: typisch 3.500–5.000 kWh pro Jahr. Mit Wäschetrockner und elektrischem Warmwasser noch deutlich mehr. Wo Familien wirklich sparen können.",/blog/stromverbrauch-familie/,Text + OG-Vorschau,mittel,Saisonal stark im Herbst
+Threads,Stromrechnung lesen,"Drei Posten auf deiner Stromrechnung verstehen:
+1) Verbrauch in kWh
+2) Arbeitspreis (Cent/kWh)
+3) Grundpreis (€/Monat)
+Multiplizieren — fertig.",/blog/stromrechnung-lesen/,Thread 2 Posts,mittel,Erklärbär
+Reels,Stromrechnung verstehen,"Vor der Kamera durchgehen: alte Stromrechnung in der Hand zeigt 3 Stellen mit Highlightern markieren.",/blog/stromrechnung-lesen/,Reel 45s,niedrig,Hoher Aufwand
+Facebook,Sonderkündigungsrecht,"Dein Stromanbieter hat den Preis erhöht? Du hast meist 14 Tage Sonderkündigungsrecht — auch in einer noch laufenden Mindestlaufzeit. So nutzt du es richtig.",/blog/strompreiserhoehung-was-tun/,Text + OG-Vorschau,hoch,Praxisnaher Anlass
+Threads,Ersatzversorgung vs Grundversorgung,"Achtung: Wenn dein Anbieter insolvent ist landest du in der Ersatzversorgung (max 3 Monate teurer Tarif) — nicht direkt in der regulären Grundversorgung. Schnell wechseln spart Geld.",/grundversorgung-wechseln/,Thread 2 Posts,mittel,Spezialfall
+Facebook,Stromverbrauch 1 Person,"Wie viel Strom braucht ein Single im Jahr? Üblich sind 1.300–2.000 kWh. Mit elektrischem Warmwasser mehr. Welche Tarifart für Singles oft besser passt.",/blog/stromverbrauch-1-person/,Text + OG-Vorschau,mittel,Long-Tail-Traffic
+Threads,DDG statt TMG im Impressum,"Hinweis: Seit Mai 2024 gilt das DDG statt das TMG. Wer noch '§ 5 TMG' im Impressum stehen hat aktualisiert das besser. Gesetzlich.",/impressum/,Thread 1 Post,niedrig,Eher Nischenpublikum aber zeigt Kompetenz
+Facebook,Stromtarif mit Preisgarantie,"Eine Preisgarantie schützt — aber nur teilweise. Bei der eingeschränkten Garantie können Steuern und Umlagen weiter steigen. So unterscheidest du.",/blog/preisgarantie-stromtarif/,Text + OG-Vorschau,hoch,Wichtiges Vertragsdetail
+Threads,Stromanbieter wechseln Schritte,"4 Schritte beim Stromanbieter-Wechsel:
+1) Verbrauch und PLZ bereithalten
+2) Tarif vergleichen
+3) Vertrag online abschliessen
+4) Neuer Anbieter kümmert sich um Kündigung
+Dauer: 10 Minuten + 4–6 Wochen Wartezeit.",/stromanbieter-wechseln/,Thread 2 Posts,hoch,Allgemeiner Einstieg
+Facebook,Bonus-Falle erkennen,"Tarif A: 700 € im 1. Jahr inkl. 200 € Bonus.
+Tarif B: 1.050 € im 1. Jahr ohne Bonus.
+Im 2. Jahr: Tarif A wieder 900 €, Tarif B bleibt 1.050 €.
+Wer wirklich günstig fährt? Kommt drauf an.",/bonus-stromtarif/,Text + OG-Vorschau,hoch,Eindrucksvolle Rechnung
+Threads,Grundpreis bei Singles wichtig,"Bei niedrigem Verbrauch (Single) zählt der Grundpreis stärker als der Arbeitspreis. Bei hohem Verbrauch (Familie) ist es umgekehrt. Tarifwahl nach Verbrauchsmenge.",/arbeitspreis-grundpreis/,Thread 1 Post,mittel,Faustregel
+Facebook,Echter Ökostrom,"Nicht jeder Ökostromtarif fördert wirklich die Energiewende. Worauf du achten solltest — und welche Label glaubwürdig sind.",/oekostrom-vergleich/,Text + OG-Vorschau,mittel,Differenzierung gegenüber Pseudo-Ökostrom
+Threads,Wieso Strom günstiger werden kann,"Strompreise sinken? Möglich — wenn Steuern reduziert werden Netze ausgebaut sind oder Marktpreise fallen. Aber: Garantiert ist nichts. Genau deshalb regelmässig vergleichen.",/stromtarif-vergleich/,Thread 1 Post,niedrig,Marktthema
+Facebook,Stromkosten senken im Haushalt,"Vor dem Tarifwechsel: 3 Hebel im Haushalt der oft mehr bringt als ein Anbieterwechsel — alte Kühlschränke Trockner Stand-by-Geräte.",/stromkosten-senken/,Text + OG-Vorschau,mittel,Realistische Spartipps
+Threads,Jahresverbrauch finden,"Du kennst deinen Stromverbrauch nicht? Schau auf die letzte Jahresrechnung — meist auf Seite 1 oder 2. Wenn nicht: Zählerstand jetzt notieren und in 3 Monaten wieder ablesen.",/stromverbrauch-kwh/,Thread 1 Post,hoch,Conversion-Voraussetzung
+Facebook,Dynamische Stromtarife,"Dynamische Tarife passen den Preis stündlich an Strom-Börsenpreise an. Spannend für Wallbox- und Wärmepumpen-Haushalte — riskant ohne smarte Steuerung. Wann es sich lohnt.",/oekostrom-vergleich/,Text + OG-Vorschau,niedrig,Spezialthema 2026
+Reels,4 Daten für Stromwechsel,"Schnell durchgewischt: PLZ Verbrauch Zählernummer IBAN — fertig.",/stromanbieter-wechseln/,Reel 20s,mittel,Sehr kompakt
+Threads,Stromanbieter seriös erkennen,"3 Warnsignale bei Stromtarifen:
+1) Vorkasse oder Kaution gefordert
+2) Sehr kurze Mindestlaufzeit kombiniert mit Bonus
+3) Preisgarantie nur auf wenige Bestandteile
+Lieber bei etablierten Anbietern.",/stromtarif-vergleich/,Thread 2 Posts,mittel,Compliance-Thema

@@ -1,0 +1,7 @@
+cluster_slug,cluster_name,pillar_url,intent,primary_keywords,supporting_urls,priority
+wechsel-vergleich,Wechsel & Vergleich,/stromanbieter-wechseln/,informational + commercial,"stromanbieter wechseln; stromanbieter vergleichen; stromtarif vergleichen","/, /stromtarif-vergleich/, /faq/",1
+vertrag-fristen,Vertragsarten & Fristen,/grundversorgung-wechseln/,informational,"grundversorgung wechseln; grundversorgung strom kündigungsfrist; stromanbieter bei umzug","/stromanbieter-bei-umzug/, /faq/",1
+tarifbestandteile,Tarifbestandteile & Kosten,/stromtarif-verstehen/,informational,"arbeitspreis strom; grundpreis strom; preisgarantie strom; bonus stromtarif","/arbeitspreis-grundpreis/, /preisgarantie-strom/, /bonus-stromtarif/",1
+verbrauch-sparen,Verbrauch & Sparen,/stromverbrauch-kwh/,informational,"stromverbrauch 1 person; stromverbrauch 2 personen; stromkosten senken","/stromkosten-senken/, /blog/",2
+oekostrom-spezial,Ökostrom & Spezialfälle,/oekostrom-vergleich/,informational + commercial,"ökostrom vergleichen; echter ökostrom; dynamischer stromtarif","/blog/, /stromtarif-vergleich/",2
+portal-trust,Portal & Vertrauen,/ueber-uns/,navigational,"über strompreis-vergleich; redaktion strompreis-vergleich","/redaktion/, /affiliate-hinweis/",3

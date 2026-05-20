@@ -1,0 +1,52 @@
+keyword,cluster,intent,page_type,priority,difficulty_heuristic,volume,target_url,status
+was ist arbeitspreis strom,tarifbestandteile,informational,blog,hoch,mittel,unbekannt,/blog/was-ist-arbeitspreis-strom/,published
+was ist grundpreis strom,tarifbestandteile,informational,blog,hoch,mittel,unbekannt,/blog/was-ist-grundpreis-strom/,published
+stromverbrauch 1 person kwh,verbrauch-sparen,informational,blog,hoch,mittel,unbekannt,/blog/stromverbrauch-1-person/,published
+stromverbrauch 2 personen kwh,verbrauch-sparen,informational,blog,hoch,mittel,unbekannt,/blog/stromverbrauch-2-personen/,published
+stromverbrauch familie kwh,verbrauch-sparen,informational,blog,hoch,niedrig,unbekannt,/blog/stromverbrauch-familie/,published
+stromtarif mit bonus,tarifbestandteile,informational,blog,hoch,mittel,unbekannt,/blog/stromtarif-mit-bonus/,published
+preisgarantie stromtarif,tarifbestandteile,informational,blog,hoch,mittel,unbekannt,/blog/preisgarantie-stromtarif/,published
+stromanbieter wechseln nach umzug,wechsel-vergleich,informational,blog,hoch,mittel,unbekannt,/blog/stromanbieter-wechseln-nach-umzug/,published
+grundversorgung oder sondervertrag strom,vertrag-fristen,informational,blog,hoch,mittel,unbekannt,/blog/grundversorgung-oder-sondervertrag-strom/,draft
+kuendigungsfrist stromvertrag,vertrag-fristen,informational,blog,hoch,niedrig,unbekannt,/blog/kuendigungsfrist-stromvertrag/,draft
+malo-id strom,wechsel-vergleich,informational,blog,mittel,niedrig,unbekannt,/blog/malo-id-strom/,draft
+strompreiserhoehung was tun,vertrag-fristen,informational,blog,hoch,mittel,unbekannt,/blog/strompreiserhoehung-was-tun/,draft
+oekostrom label erklaert,oekostrom-spezial,informational,blog,hoch,mittel,unbekannt,/blog/oekostrom-label-erklaert/,draft
+stromrechnung lesen,tarifbestandteile,informational,blog,hoch,mittel,unbekannt,/blog/stromrechnung-lesen/,draft
+stromanbieter wechseln schritt für schritt,wechsel-vergleich,informational,blog,hoch,mittel,unbekannt,/blog/stromanbieter-wechseln-schritt-fuer-schritt/,queued
+wann lohnt sich ein stromanbieterwechsel,wechsel-vergleich,informational,blog,hoch,mittel,unbekannt,/blog/wann-lohnt-sich-stromanbieterwechsel/,queued
+stromvergleich richtig filtern,wechsel-vergleich,informational,blog,hoch,mittel,unbekannt,/blog/stromvergleich-richtig-einstellen/,queued
+stromtarif vergleichen worauf achten,wechsel-vergleich,informational,blog,hoch,mittel,unbekannt,/blog/stromtarif-vergleichen-worauf-achten/,queued
+stromanbieter wechseln dauer,wechsel-vergleich,informational,blog,mittel,niedrig,unbekannt,/blog/stromanbieter-wechseln-dauer/,queued
+stromanbieter wechseln 24 stunden,wechsel-vergleich,informational,blog,mittel,mittel,unbekannt,/blog/stromanbieter-wechseln-24-stunden/,queued
+ersatzversorgung vs grundversorgung strom,vertrag-fristen,informational,blog,hoch,mittel,unbekannt,/blog/ersatzversorgung-vs-grundversorgung/,queued
+sonderkuendigungsrecht strom preiserhoehung,vertrag-fristen,informational,blog,hoch,mittel,unbekannt,/blog/sonderkuendigungsrecht-strom/,queued
+stromvertrag widerrufen online,vertrag-fristen,informational,blog,mittel,mittel,unbekannt,/blog/stromvertrag-widerrufen/,queued
+stromvertrag bei umzug kündigen,vertrag-fristen,informational,blog,mittel,mittel,unbekannt,/blog/stromvertrag-kuendigen-bei-umzug/,queued
+preisgarantie strom eingeschraenkt oder umfassend,tarifbestandteile,informational,blog,hoch,mittel,unbekannt,/blog/preisgarantie-eingeschraenkt-umfassend/,queued
+bonus stromtarif zweites jahr,tarifbestandteile,informational,blog,hoch,niedrig,unbekannt,/blog/bonus-stromtarif-zweites-jahr/,queued
+pakettarif strom nachteile,tarifbestandteile,informational,blog,mittel,mittel,unbekannt,/blog/pakettarif-strom-nachteile/,queued
+vorkasse kaution strom vermeiden,tarifbestandteile,informational,blog,mittel,mittel,unbekannt,/blog/vorkasse-kaution-strom/,queued
+stromverbrauch 3 personen kwh,verbrauch-sparen,informational,blog,hoch,niedrig,unbekannt,/blog/stromverbrauch-3-personen/,queued
+stromverbrauch 4 personen kwh,verbrauch-sparen,informational,blog,hoch,niedrig,unbekannt,/blog/stromverbrauch-4-personen/,queued
+strom sparen im haushalt sofort,verbrauch-sparen,informational,blog,mittel,hoch,unbekannt,/blog/strom-sparen-haushalt/,queued
+stromkosten berechnen kwh mal preis,verbrauch-sparen,informational,blog,mittel,niedrig,unbekannt,/blog/stromkosten-berechnen/,queued
+homeoffice stromverbrauch pro jahr,verbrauch-sparen,informational,blog,mittel,mittel,unbekannt,/blog/homeoffice-stromverbrauch/,queued
+echter oekostrom woran erkennen,oekostrom-spezial,informational,blog,hoch,mittel,unbekannt,/blog/echter-oekostrom-erkennen/,queued
+ist oekostrom teurer,oekostrom-spezial,informational,blog,mittel,mittel,unbekannt,/blog/ist-oekostrom-teurer/,queued
+dynamischer stromtarif sinnvoll,oekostrom-spezial,informational,blog,mittel,hoch,unbekannt,/blog/dynamischer-stromtarif/,queued
+doppeltarif strom haushalt,oekostrom-spezial,informational,blog,niedrig,mittel,unbekannt,/blog/doppeltarif-strom/,queued
+wärmestrom erklären,oekostrom-spezial,informational,blog,niedrig,mittel,unbekannt,/blog/waermestrom-erklaert/,queued
+zählernummer zählerstand malo-id unterschied,wechsel-vergleich,informational,blog,mittel,niedrig,unbekannt,/blog/zaehlernummer-zaehlerstand-malo/,queued
+stromanbieter seriös erkennen,wechsel-vergleich,informational,blog,mittel,mittel,unbekannt,/blog/stromanbieter-serioes-erkennen/,queued
+abschlag strom zu hoch,tarifbestandteile,informational,blog,mittel,mittel,unbekannt,/blog/abschlag-strom-zu-hoch/,queued
+zählerstand ablesen strom,wechsel-vergleich,informational,blog,niedrig,niedrig,unbekannt,/blog/zaehlerstand-ablesen/,queued
+stromtarif ohne vorkasse,tarifbestandteile,informational,blog,mittel,niedrig,unbekannt,/blog/stromtarif-ohne-vorkasse/,queued
+stromkosten single haushalt,verbrauch-sparen,informational,blog,mittel,mittel,unbekannt,/blog/stromkosten-single/,queued
+stromkosten paar,verbrauch-sparen,informational,blog,mittel,mittel,unbekannt,/blog/stromkosten-paar/,queued
+stromkosten familie,verbrauch-sparen,informational,blog,mittel,mittel,unbekannt,/blog/stromkosten-familie/,queued
+stromwechsel abgelehnt,wechsel-vergleich,informational,blog,niedrig,niedrig,unbekannt,/blog/stromwechsel-abgelehnt/,queued
+strompreis zusammensetzung,tarifbestandteile,informational,blog,mittel,mittel,unbekannt,/blog/strompreis-zusammensetzung/,queued
+kilowattstunde einfach erklärt,tarifbestandteile,informational,blog,niedrig,niedrig,unbekannt,/blog/kilowattstunde-erklaert/,queued
+strom sparen im homeoffice,verbrauch-sparen,informational,blog,niedrig,mittel,unbekannt,/blog/strom-sparen-homeoffice/,queued
+strom sparen mit alten geräten,verbrauch-sparen,informational,blog,niedrig,mittel,unbekannt,/blog/strom-sparen-alte-geraete/,queued

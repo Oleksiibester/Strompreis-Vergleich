@@ -1,0 +1,11 @@
+# robots.txt – strompreis-vergleich.de
+
+User-agent: *
+Allow: /
+
+# Build-Quellverzeichnis nicht indexieren (sollte ohnehin nicht deployed werden)
+Disallow: /_build/
+
+# CSS und JS bewusst NICHT blocken — Suchmaschinen müssen die Seite rendern können.
+
+Sitemap: https://strompreis-vergleich.de/sitemap.xml
